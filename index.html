@@ -38,11 +38,11 @@
   .btn-ghost{display:inline-block;font-size:.63rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mid);text-decoration:none;border-bottom:1px solid var(--light);padding-bottom:3px;transition:color .25s,border-color .25s}
   .btn-ghost:hover{color:var(--accent);border-color:var(--accent)}
   .hero-right{position:relative;background:var(--white);overflow:hidden}
-  .hero-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px;width:100%;height:100%}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:3px;width:100%;height:100%}
   .hero-grid-item{overflow:hidden;background:#dde2ea}
-  .hero-grid-item img{width:100%;height:100%;object-fit:cover;filter:grayscale(10%);transition:transform .8s,filter .4s}
+  .hero-grid-item img,.hero-grid-item video{width:100%;height:100%;object-fit:cover;filter:grayscale(10%);transition:transform .8s,filter .4s}
   .hero-grid-item:hover img{transform:scale(1.05);filter:grayscale(0%)}
-  .hero-grid-item:first-child{grid-row:span 2}
+  .hero-grid-item:first-child{grid-row:span 3}
 
   section{padding:100px 56px}
   .section-label{font-size:.6rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
@@ -100,6 +100,9 @@
   .exp-date{font-size:.6rem;font-weight:500;letter-spacing:.12em;color:var(--accent);white-space:nowrap;margin-left:12px}
   .exp-company{font-size:.7rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:10px}
   .exp-desc{font-size:.77rem;font-weight:300;line-height:1.8;color:var(--mid)}
+  .exp-desc + .exp-desc{margin-top:8px}
+  .exp-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .exp-tag{font-size:.55rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--accent-pale);padding:3px 9px}
   .experience-right{display:flex;flex-direction:column;gap:36px;justify-content:center}
   .edu-block{padding:32px 36px;background:var(--white);border-left:3px solid var(--accent)}
   .edu-badge{font-size:.57rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
@@ -158,7 +161,8 @@
   .lb-arrow:disabled{opacity:.2;cursor:default}
 
   .lb-img-wrap{flex:1;max-height:72vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
-  .lb-img-wrap img{max-width:100%;max-height:72vh;object-fit:contain;display:block}
+  .lb-img-wrap img,.lb-img-wrap video{max-width:100%;max-height:72vh;object-fit:contain;display:block}
+  .lb-main.no-media{display:none}
 
   .lb-bottom{text-align:center;padding:20px 24px 0;width:100%;max-width:1100px}
   .lb-title{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:#fff;margin-bottom:6px}
@@ -213,10 +217,10 @@
 
 <section id="hero">
   <div class="hero-left">
-    <p class="hero-eyebrow">Architecture · Design · Technology</p>
+    <p class="hero-eyebrow">Architecture · Construction · Technology</p>
     <h1 class="hero-name">Gaia<br><em>Rillosi</em></h1>
     <p class="hero-tagline">Bridging spatial thinking<br>with computational precision.</p>
-    <p class="hero-desc">Architecture student at NYU studying Computer Science with minors in Business, Construction Management, and Urban Design. Fluent in both pencil and code — from freehand sketches of Trajan's Column to SolidWorks fabrication models.</p>
+    <p class="hero-desc">Computer Science student at NYU with minors in Business Studies, Construction Management, and Architectural Studies. Former Assistant Project Manager at Sciame Construction, where I also built the software my team used. Fluent in both pencil and code — from freehand sketches of Trajan's Column to automation tools for a Manhattan general contractor.</p>
     <div class="hero-cta">
       <a href="#portfolio" class="btn-primary">View Work</a>
       <a href="#contact" class="btn-ghost">Get in Touch</a>
@@ -224,6 +228,7 @@
   </div>
   <div class="hero-right">
     <div class="hero-grid">
+      <div class="hero-grid-item"><video src="etude-animation.mp4" autoplay muted loop playsinline></video></div>
       <div class="hero-grid-item"><img src="hero1.jpg" alt="Set build" onerror="this.style.display='none'"></div>
       <div class="hero-grid-item"><img src="hero2.jpg" alt="Drawing" onerror="this.style.display='none'"></div>
       <div class="hero-grid-item"><img src="hero3.jpg" alt="Portfolio work" onerror="this.style.display='none'"></div>
@@ -237,11 +242,11 @@
     <h2 class="section-title">Where Art<br>Meets <em>Architecture</em></h2>
     <div class="divider"></div>
     <p class="about-text">I'm a dual-background designer with roots at SCAD's architecture program and now pursuing Computer Science at NYU — because I believe the future of design lives at the intersection of spatial intuition and technical craft.</p>
-    <p class="about-text">From building full theatrical sets for Chicago and Les Miserables, to designing infrastructure for Union Square market vendors, to producing stop-motion animation — my work spans every scale and medium.</p>
+    <p class="about-text">From building full theatrical sets for Chicago and Les Miserables, to designing infrastructure for Union Square market vendors, to managing luxury retail builds and writing the tools that automate a contractor's change orders — my work spans every scale and medium.</p>
     <div class="about-stats">
       <div><div class="stat-num">4.0</div><div class="stat-label">GPA at SCAD</div></div>
       <div><div class="stat-num">3.6</div><div class="stat-label">GPA at NYU</div></div>
-      <div><div class="stat-num">11</div><div class="stat-label">Portfolio Projects</div></div>
+      <div><div class="stat-num">18</div><div class="stat-label">Portfolio Projects</div></div>
       <div><div class="stat-num">4</div><div class="stat-label">Disciplines</div></div>
     </div>
   </div>
@@ -251,13 +256,26 @@
       <div class="skill-tags">
         <span class="skill-tag">SolidWorks</span><span class="skill-tag">AutoCAD</span>
         <span class="skill-tag">3D Scanning</span><span class="skill-tag">Mesh Processing</span>
+        <span class="skill-tag">3D Animation</span>
       </div>
     </div>
     <div class="skill-group">
       <div class="skill-group-title">Programming</div>
       <div class="skill-tags">
-        <span class="skill-tag">Python</span><span class="skill-tag">C++</span>
-        <span class="skill-tag">C</span><span class="skill-tag">Java</span>
+        <span class="skill-tag">Python</span><span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Node / Express</span><span class="skill-tag">MongoDB</span>
+        <span class="skill-tag">Chrome Extensions</span><span class="skill-tag">LLM / Claude API</span>
+        <span class="skill-tag">Excel &amp; Outlook Automation</span>
+        <span class="skill-tag">C++</span><span class="skill-tag">C</span><span class="skill-tag">Java</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">Construction Management</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Bid Leveling</span><span class="skill-tag">Quantity Takeoffs</span>
+        <span class="skill-tag">Scope Sheets</span><span class="skill-tag">Cost Reconciliation</span>
+        <span class="skill-tag">Change Orders</span><span class="skill-tag">RFIs</span>
+        <span class="skill-tag">Bluebeam</span>
       </div>
     </div>
     <div class="skill-group">
@@ -289,7 +307,9 @@
       <button class="filter-btn" data-filter="drawing">Drawings</button>
       <button class="filter-btn" data-filter="build">Builds</button>
       <button class="filter-btn" data-filter="miniature">Miniature</button>
+      <button class="filter-btn" data-filter="animation">Animation</button>
       <button class="filter-btn" data-filter="casestudy">Case Study</button>
+      <button class="filter-btn" data-filter="software">Software</button>
     </div>
   </div>
 
@@ -419,6 +439,20 @@
       <div class="project-arrow">&#8594;</div>
     </div>
 
+    <div class="project-group-label">&#8212;&#8194;3D Animation</div>
+
+    <div class="project-row" data-category="animation"
+         data-title="Étude — A Building That Plays" data-year="Fall 2026" data-medium="3D Modeling &amp; Animation"
+         data-desc="Final project for Computer Graphics at NYU. A fictional apartment tower designed as an instrument: a ball drops down the façade, striking balconies that each sound a note, in a six-second animated sequence set on a city street at night."
+         data-images="etude-animation.mp4"
+         onclick="openLightbox(this)">
+      <div class="project-num">10</div>
+      <div class="project-main"><div class="project-title">Étude — A Building That Plays</div><div class="project-subtitle">3D Modeling &amp; Animation &nbsp;·&nbsp; Computer Graphics, NYU</div></div>
+      <div class="project-category">Animation</div>
+      <div class="project-year">Fall 2026</div>
+      <div class="project-arrow">&#8594;</div>
+    </div>
+
     <div class="project-group-label">&#8212;&#8194;Case Studies</div>
 
     <div class="project-row" data-category="casestudy"
@@ -426,7 +460,7 @@
          data-desc="Comprehensive case study of Le Corbusier's Le Petit Cabanon for Graphics of the Building Arts 115 at SCAD. Includes 1/2-inch scale floor plan, section, elevations, plan oblique exploded projection, entourage sketch, and perspective projection."
          data-images="cabanon-1.jpg,cabanon-2.jpg"
          onclick="openLightbox(this)">
-      <div class="project-num">10</div>
+      <div class="project-num">11</div>
       <div class="project-main"><div class="project-title">Le Petit Cabanon</div><div class="project-subtitle">Le Corbusier Case Study &nbsp;·&nbsp; Graphite Pencils &nbsp;·&nbsp; Building Arts 115, SCAD</div></div>
       <div class="project-category">Case Study</div>
       <div class="project-year">Winter 2024</div>
@@ -438,10 +472,84 @@
          data-desc="Full design research project for NYU Architecture in Context. Thesis: Union Square is nothing without its people. Phase 1: spatial argument through analytical drawings and diagrams. Phase 2: design solution — Union Commons, a dedicated infrastructure hub for market vendors with ground floor plan, top floor plan, site plan, three elevations, and a scaled physical model."
          data-images="unionsq-1.jpg,unionsq-2.jpg,unionsq-3.jpg,unionsq-4.jpg,unionsq-5.jpg"
          onclick="openLightbox(this)">
-      <div class="project-num">11</div>
+      <div class="project-num">12</div>
       <div class="project-main"><div class="project-title">Union Square — Union Commons</div><div class="project-subtitle">Spatial Argument + Design Solution &nbsp;·&nbsp; Architecture in Context, NYU</div></div>
       <div class="project-category">Case Study</div>
       <div class="project-year">Fall 2025</div>
+      <div class="project-arrow">&#8594;</div>
+    </div>
+
+    <div class="project-group-label">&#8212;&#8194;Software &amp; Automation</div>
+
+    <div class="project-row" data-category="software"
+         data-title="CO Automation" data-year="2026" data-medium="Chrome Extension · Python · Claude API · Excel &amp; Outlook COM"
+         data-desc="Built for a Manhattan general contractor's project management team. A browser side-panel extension paired with a Python host that reads subcontractor change-order emails, extracts backup PDFs with the Claude API, fuzzy-matches each to its project and subcontractor, and files it into the shared drive — updating each sub's CO log and the project cost ledger. Includes a PM approve/reject review screen, duplicate and resubmission detection, weekly cost-ledger snapshots, and automated Monday summary emails per PM. Covered by 550+ automated tests."
+         data-images=""
+         onclick="openLightbox(this)">
+      <div class="project-num">13</div>
+      <div class="project-main"><div class="project-title">CO Automation</div><div class="project-subtitle">Change-order pipeline &nbsp;·&nbsp; Built at a General Contractor</div></div>
+      <div class="project-category">Software</div>
+      <div class="project-year">2026</div>
+      <div class="project-arrow">&#8594;</div>
+    </div>
+
+    <div class="project-row" data-category="software"
+         data-title="LOI Generator" data-year="2026" data-medium="Chrome Extension · Claude API · docxtemplater · pdf-lib"
+         data-desc="Turns a subcontractor's proposal PDF into a ready-to-sign Letter of Intent. Extracts project, subcontractor, scope, and price; shows an editable review screen so the PM can correct anything; then fills the company's Word template and merges it with the original proposal into one PDF. Runs entirely locally, with no cloud file conversion."
+         data-images=""
+         onclick="openLightbox(this)">
+      <div class="project-num">14</div>
+      <div class="project-main"><div class="project-title">LOI Generator</div><div class="project-subtitle">Letters of Intent from proposal PDFs &nbsp;·&nbsp; Built at a General Contractor</div></div>
+      <div class="project-category">Software</div>
+      <div class="project-year">2026</div>
+      <div class="project-arrow">&#8594;</div>
+    </div>
+
+    <div class="project-row" data-category="software"
+         data-title="RFI Assistant" data-year="2026" data-medium="Chrome Extension · PDF.js · IndexedDB · Claude API"
+         data-desc="Helps PMs draft and answer Requests for Information and check them against the drawing set. Indexes drawing PDFs locally with a discipline-aware sheet classifier, and verifies that cited text actually appears on a sheet before the AI is allowed to reference that sheet number. Validated against real project RFIs."
+         data-images=""
+         onclick="openLightbox(this)">
+      <div class="project-num">15</div>
+      <div class="project-main"><div class="project-title">RFI Assistant</div><div class="project-subtitle">Drafting RFIs against drawing sets &nbsp;·&nbsp; Built at a General Contractor</div></div>
+      <div class="project-category">Software</div>
+      <div class="project-year">2026</div>
+      <div class="project-arrow">&#8594;</div>
+    </div>
+
+    <div class="project-row" data-category="software"
+         data-title="Scope Sheet Automation" data-year="2026 — In Progress" data-medium="Python · PDF Text Extraction · Excel"
+         data-desc="Reads full construction drawing sets (often 100+ sheets), cross-references notes between drawings, and drafts trade-by-trade scope sheets in the company's Excel template — citing the note and drawing behind every line so nothing is missed in a subcontractor's price. Drafts are reviewed by the PM before use."
+         data-images=""
+         onclick="openLightbox(this)">
+      <div class="project-num">16</div>
+      <div class="project-main"><div class="project-title">Scope Sheet Automation</div><div class="project-subtitle">Drawing sets to trade scope sheets &nbsp;·&nbsp; Built at a General Contractor</div></div>
+      <div class="project-category">Software</div>
+      <div class="project-year">2026</div>
+      <div class="project-arrow">&#8594;</div>
+    </div>
+
+    <div class="project-row" data-category="software"
+         data-title="Punchlist" data-year="Fall 2026" data-medium="Node.js · Express · MongoDB"
+         data-desc="A full-stack web app for tracking construction punch list items from walkthrough to close-out. Final project for Applied Internet Technologies at NYU."
+         data-images=""
+         onclick="openLightbox(this)">
+      <div class="project-num">17</div>
+      <div class="project-main"><div class="project-title">Punchlist</div><div class="project-subtitle">Construction punch list tracker &nbsp;·&nbsp; Applied Internet Technologies, NYU</div></div>
+      <div class="project-category">Software</div>
+      <div class="project-year">Fall 2026</div>
+      <div class="project-arrow">&#8594;</div>
+    </div>
+
+    <div class="project-row" data-category="software"
+         data-title="Floor Plan Parser — AI Research" data-year="2026" data-medium="Python · DXF · Computational Geometry"
+         data-desc="Research groundwork for training generative AI on architectural floor plans the way language models learn from text. Built a Python DXF parser that extracts room labels, wall geometry, door swings, and dimensions into structured JSON with visualizations."
+         data-images=""
+         onclick="openLightbox(this)">
+      <div class="project-num">18</div>
+      <div class="project-main"><div class="project-title">Floor Plan Parser — AI Research</div><div class="project-subtitle">Generative AI for floor plans &nbsp;·&nbsp; Independent Research</div></div>
+      <div class="project-category">Software</div>
+      <div class="project-year">2026</div>
       <div class="project-arrow">&#8594;</div>
     </div>
   </div>
@@ -454,17 +562,30 @@
     <div class="divider"></div>
     <div class="experience-list">
       <div class="exp-item">
-        <div class="exp-meta"><div class="exp-role">Junior Executive Assistant</div><div class="exp-date">Jul 2025 – Present</div></div>
+        <div class="exp-meta"><div class="exp-role">Assistant Project Manager</div><div class="exp-date">Jun 2026 – Dec 2026</div></div>
+        <div class="exp-company">Sciame Construction, LLC — New York, NY</div>
+        <div class="exp-desc">Supported a Senior Vice President on luxury retail flagships and a Financial District lobby &amp; amenity renovation. Built bid leveling sheets, quantity takeoffs, and trade scope sheets; prepared a DD-to-GMP cost reconciliation for ownership; managed subcontractor outreach and RFIs; attended OAC and site meetings.</div>
+        <div class="exp-desc">Also designed and built the team's internal software: a change-order automation system (Python + browser extension + Claude API) that files sub COs and updates cost ledgers automatically, plus tools for generating Letters of Intent, drafting RFIs, and drafting scope sheets from drawing sets.</div>
+        <div class="exp-tags"><span class="exp-tag">Project Management</span><span class="exp-tag">Estimating</span><span class="exp-tag">Software Development</span><span class="exp-tag">AI Automation</span></div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-meta"><div class="exp-role">Founder, Vice President &amp; Coach</div><div class="exp-date">Sep 2026 – Present</div></div>
+        <div class="exp-company">NYU Violets Women's Club Volleyball — New York, NY</div>
+        <div class="exp-desc">Founded and run a 36-player program across three competitive teams. Built and balanced a ~$13K season budget and dues structure, negotiated facility rentals across Manhattan, and scheduled practices, tournaments, and scrimmages. Lead the NYU club affiliation application and sponsorship outreach, and coach the team.</div>
+        <div class="exp-tags"><span class="exp-tag">Leadership</span><span class="exp-tag">Budgeting</span><span class="exp-tag">Coaching</span></div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-meta"><div class="exp-role">Junior Executive Assistant</div><div class="exp-date">Jul 2025 – Jun 2026</div></div>
         <div class="exp-company">Extravega Milano SRL — Milan, Italy</div>
         <div class="exp-desc">Partnered with CEO on architectural fabrication and project execution. Researched 3D scanning and mesh processing techniques; produced SolidWorks models; conducted site visits and participated in client meetings.</div>
       </div>
       <div class="exp-item">
-        <div class="exp-meta"><div class="exp-role">Construction Management Team</div><div class="exp-date">Sep 2025 – Present</div></div>
+        <div class="exp-meta"><div class="exp-role">Construction Management Team</div><div class="exp-date">Sep 2025 – Jun 2026</div></div>
         <div class="exp-company">Earthquake Engineering Research Institute — New York, NY</div>
         <div class="exp-desc">Designed and built a balsa wood structural model to withstand seismic loads. Collaborated in multidisciplinary team analyzing structural performance under simulated earthquake conditions.</div>
       </div>
       <div class="exp-item">
-        <div class="exp-meta"><div class="exp-role">Marketing &amp; Sales Consultant</div><div class="exp-date">Dec 2025 – Present</div></div>
+        <div class="exp-meta"><div class="exp-role">Marketing &amp; Sales Consultant</div><div class="exp-date">Dec 2025 – Jun 2026</div></div>
         <div class="exp-company">Studio Pilates — New York, NY</div>
         <div class="exp-desc">Lead generation, sales outreach, customer data analysis, and campaign performance optimization to improve marketing strategy and conversion rates.</div>
       </div>
@@ -510,7 +631,7 @@
         <div class="hobby-photo-placeholder" style="display:none"><div class="hobby-photo-placeholder-label">Running</div><div class="hobby-photo-placeholder-hint">Add running.jpg</div></div>
       </div>
       <div class="hobby-name">Running</div>
-      <div class="hobby-detail">Long-distance runner with many races to come. If your body does hard things, your mind can do anything.</div>
+      <div class="hobby-detail">Marathoner — including the NYC Marathon for Team for Kids, raising about $5,000. If your body does hard things, your mind can do anything.</div>
       <span class="hobby-stat">3 Halfs · 2 Fulls</span>
     </div>
     <div class="hobby-card">
@@ -543,7 +664,8 @@
         <div class="hobby-photo-placeholder" style="display:none"><div class="hobby-photo-placeholder-label">Volleyball</div><div class="hobby-photo-placeholder-hint">Add volleyball.mp4</div></div>
       </div>
       <div class="hobby-name">Volleyball</div>
-      <div class="hobby-detail">Team sport, quick thinking, and a love for the game — on court whenever possible.</div>
+      <div class="hobby-detail">Years of playing and coaching — now I founded and run NYU's Violets women's club team.</div>
+      <span class="hobby-stat">Founder · VP · Coach</span>
     </div>
   </div>
 </section>
@@ -667,15 +789,24 @@ function renderGallery() {
 
   wrap.innerHTML = '';
   dots.innerHTML = '';
+  document.querySelector('.lb-main').classList.toggle('no-media', total === 0);
 
   if (total === 0) {
-    wrap.innerHTML = '<div class="lb-no-image"><div class="lb-no-image-label">No images yet</div><div class="lb-no-image-hint">Add filenames to data-images on this project row</div></div>';
     counter.textContent = '';
   } else {
-    var img = document.createElement('img');
-    img.src = gallery.images[i];
-    img.alt = 'Project image ' + (i + 1);
-    wrap.appendChild(img);
+    var src = gallery.images[i];
+    var media;
+    if (/\.(mp4|webm|mov)$/i.test(src)) {
+      media = document.createElement('video');
+      media.src = src;
+      media.controls = true; media.autoplay = true; media.loop = true;
+      media.muted = false; media.playsInline = true;
+    } else {
+      media = document.createElement('img');
+      media.alt = 'Project image ' + (i + 1);
+      media.src = src;
+    }
+    wrap.appendChild(media);
     counter.textContent = (i + 1) + ' / ' + total;
 
     for (var d = 0; d < total; d++) {
@@ -698,6 +829,7 @@ function galleryNav(dir) {
 }
 
 function closeLightbox() {
+  document.getElementById('lb-img-wrap').innerHTML = '';
   document.getElementById('lightbox').classList.remove('active');
   document.body.style.overflow = '';
 }
